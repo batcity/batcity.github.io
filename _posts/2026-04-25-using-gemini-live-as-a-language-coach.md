@@ -25,12 +25,4 @@ Sunday: Spanish
 
 Don’t ask me if I want to change things up; I only want you to teach me the language. 
 Keep things fun and use three-word sentences, please.
-
-Pick one randomly from the following topics while teaching me the language to keep the chat interesting:
-
-- History
-- Geography
-- Science
-- Movies
-- Anime
 ```
